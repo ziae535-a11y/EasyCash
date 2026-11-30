@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/FirstFragment">
+
+    <fragment
+        android:id="@+id/FirstFragment"
+        android:name="com.example.myapplication.FirstFragment"
+        tools:layout="@layout/fragment_first">
+        <action
+            android:id="@+id/action_FirstFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+        <action
+            android:id="@+id/action_FirstFragment_to_forgotpass"
+            app:destination="@id/forgotpass" />
+        <action
+            android:id="@+id/action_FirstFragment_to_registerUser"
+            app:destination="@id/registerUser" />
+    </fragment>
+    <fragment
+        android:id="@+id/SecondFragment"
+        android:name="com.example.myapplication.SecondFragment"
+        tools:layout="@layout/fragment_second">
+        <action
+            android:id="@+id/action_SecondFragment_to_thirdFragment"
+            app:destination="@id/ThirdFragment" />
+        <action
+            android:id="@+id/action_SecondFragment_to_fourthFragment"
+            app:destination="@id/fourthFragment" />
+        <action
+            android:id="@+id/action_SecondFragment_to_utilityBillsec"
+            app:destination="@id/utilityBillsec" />
+        <action
+            android:id="@+id/action_SecondFragment_to_UDetails"
+            app:destination="@id/UDetails" />
+    </fragment>
+    <fragment
+        android:id="@+id/ThirdFragment"
+        android:name="com.example.myapplication.ThirdFragment"
+        android:label="ThirdFragment" >
+        <action
+            android:id="@+id/action_ThirdFragment_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/fourthFragment"
+        android:name="com.example.myapplication.FourthFragment"
+        android:label="fragment_fourth"
+        tools:layout="@layout/fragment_fourth" >
+        <action
+            android:id="@+id/action_fourthFragment_to_transactionComfirmation"
+            app:destination="@id/transactionComfirmation" />
+    </fragment>
+    <fragment
+        android:id="@+id/forgotpass"
+        android:name="com.example.myapplication.Forgotpass"
+        android:label="fragment_forgotpass"
+        tools:layout="@layout/fragment_forgotpass" >
+        <action
+            android:id="@+id/action_forgotpass_to_restCodeFragment"
+            app:destination="@id/restCodeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/transactionComfirmation"
+        android:name="com.example.myapplication.TransactionComfirmation"
+        android:label="fragment_transaction_comfirmation"
+        tools:layout="@layout/fragment_transaction_comfirmation" >
+        <action
+            android:id="@+id/action_transactionComfirmation_to_transactionReciptFragment"
+            app:destination="@id/transactionReceiptFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/utilityBillsec"
+        android:name="com.example.myapplication.UtilityBillsec"
+        android:label="fragment_utility_billsec"
+        tools:layout="@layout/fragment_utility_billsec" >
+        <action
+            android:id="@+id/action_utilityBillsec_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+        <action
+            android:id="@+id/action_utilityBillsec_to_transactionComfirmation"
+            app:destination="@id/transactionComfirmation" />
+    </fragment>
+    <fragment
+        android:id="@+id/transactionReceiptFragment"
+        android:name="com.example.myapplication.TransactionReceiptFragment"
+        android:label="fragment_transaction_receipt"
+        tools:layout="@layout/fragment_transaction_receipt" >
+        <action
+            android:id="@+id/action_transactionReceiptFragment_to_SecondFragment"
+            app:destination="@id/SecondFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/restCodeFragment"
+        android:name="com.example.myapplication.RestCodeFragment"
+        android:label="fragment_rest_code"
+        tools:layout="@layout/fragment_reset_code" >
+        <action
+            android:id="@+id/action_restCodeFragment_to_restpassword"
+            app:destination="@id/resetpassword" />
+        <action
+            android:id="@+id/action_restCodeFragment_to_FirstFragment3"
+            app:destination="@id/FirstFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/resetpassword"
+        android:name="com.example.myapplication.ResetPassword"
+        android:label="fragment_restpassword">
+        <action
+            android:id="@+id/action_restpassword_to_FirstFragment"
+            app:destination="@id/FirstFragment" />
+        <action
+            android:id="@+id/action_resetpassword_to_restCodeFragment"
+            app:destination="@id/restCodeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/registerUser"
+        android:name="com.example.myapplication.RegisterUser"
+        android:label="fragment_register_user"
+        tools:layout="@layout/fragment_register_user" >
+        <action
+            android:id="@+id/action_registerUser_to_restCodeFragment"
+            app:destination="@id/restCodeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/UDetails"
+        android:name="com.example.myapplication.UDetails"
+        android:label="fragment_u_details"
+        tools:layout="@layout/fragment_u_details" />
+</navigation>
